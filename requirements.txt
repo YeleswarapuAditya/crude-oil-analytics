@@ -1,0 +1,8 @@
+# scripts/convert_eia_xls.py
+xlrd>=2.0
+
+# notebooks/05_custom_model.py
+# Databricks serverless compute already provides these; listed for running the model elsewhere.
+numpy
+pandas
+scikit-learn>=1.2

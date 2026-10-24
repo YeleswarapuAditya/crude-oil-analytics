@@ -1,0 +1,29 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# Secrets: never commit these
+.env
+*.pem
+*.key
+
+# Raw downloads and Databricks exports
+*.xls
+*.xlsx
+*.zip
+*.dbc
+*.html
+data/raw/
+
+# Source files that are linked, not redistributed (see data/README.md)
+data/OPEC_oil_production.csv
+data/owid-energy-data.csv
