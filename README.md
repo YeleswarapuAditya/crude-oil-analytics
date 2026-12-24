@@ -41,7 +41,7 @@ The rules were written down before any modelling, so I couldn't move the goalpos
 ## How it works
 
 ```mermaid
-flowchart LR
+flowchart TD
     A[EIA Brent and WTI prices] --> B[Bronze: raw copies]
     C[OPEC output] --> B
     D[Our World in Data energy] --> B

@@ -1,2 +1,4 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+# Count the SQL notebooks in the GitHub language bar
+*.sql linguist-detectable=true
