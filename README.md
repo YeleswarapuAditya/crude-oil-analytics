@@ -32,7 +32,7 @@ The rules were written down before any modelling, so I couldn't move the goalpos
 | Last month's average | 5.56 | 8.36 | 6.42 | 57.8 |
 | Databricks AI_FORECAST | 14.33 | 18.49 | 17.43 | 68.9 |
 
-**Why the last price is so hard to beat.** Today's price already reflects what traders know, so most of next month's change comes from news nobody has yet.
+**Why the last price is so hard to beat.** You can't account for every factor that moves oil, up or down. Today's price already includes what traders know, so it's the best simple guess you can make.
 
 **One result worth a second look.** AI_FORECAST got the direction right 68.9% of the time. Always guessing "down" would have scored 53.3%. Over 45 months that is suggestive, not proof.
 
@@ -94,7 +94,9 @@ The cleaning step kept only rows with an oil *production* figure. From 2017 the 
 
 ## What I would do next
 
-Add US inventory data and the futures curve, then test whether either beats the last price in calm and crisis periods separately.
+Add US oil inventories. My model only used past prices, and stock levels would tell it something new: whether supply is running short or building up.
+
+I also thought about modelling calm and crisis months separately. But you can't forecast when a crisis will come, how far it will move the price, or which way, so inventories are the better bet.
 
 ## Run it yourself
 
