@@ -87,7 +87,7 @@ SELECT
     ELSE 'Other'
   END AS producer_group
 FROM crude_oil_analytics.bronze.raw_energy
-WHERE oil_production IS NOT NULL
+WHERE (oil_production IS NOT NULL OR oil_consumption IS NOT NULL)
   AND year >= 2000
   AND iso_code IS NOT NULL;
 

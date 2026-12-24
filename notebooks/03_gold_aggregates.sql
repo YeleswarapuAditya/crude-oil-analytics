@@ -102,10 +102,19 @@ SELECT
   year,
   ROUND(SUM(CASE WHEN country IN ('China','India') THEN oil_consumption_twh ELSE 0 END), 0) AS china_india_consumption_twh,
   ROUND(SUM(CASE WHEN country IN ('United States','Germany','France','United Kingdom','Japan','Canada','Italy')
-                 THEN oil_consumption_twh ELSE 0 END), 0) AS g7_consumption_twh
+                 THEN oil_consumption_twh ELSE 0 END), 0) AS g7_consumption_twh,
+  COUNT(CASE WHEN country IN ('China','India') AND oil_consumption_twh IS NOT NULL THEN 1 END) AS china_india_countries,
+  COUNT(CASE WHEN country IN ('United States','Germany','France','United Kingdom','Japan','Canada','Italy')
+              AND oil_consumption_twh IS NOT NULL THEN 1 END) AS g7_countries
 FROM crude_oil_analytics.silver.country_oil
 GROUP BY year
 ORDER BY year;
+
+-- COMMAND ----------
+
+SELECT year, china_india_countries, g7_countries
+FROM crude_oil_analytics.gold.demand_shift
+WHERE china_india_countries <> 2 OR g7_countries <> 7;
 
 -- COMMAND ----------
 

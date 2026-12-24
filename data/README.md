@@ -35,4 +35,6 @@ Run the first cell of `notebooks/01_bronze_ingest.sql`, then upload all four CSV
 | Brent and WTI trade on different calendars | Spread uses shared trading days only (6,050 since Jan 2000) |
 | 16 months since 2000 have fewer than 15 Brent trading days (minimum 9, Mar 2006) | Kept; none fall in the forecast test period |
 | OWID mixes countries with regional totals | Silver keeps rows with an ISO country code only |
+| OWID gives no oil production for France, Germany and Japan from 2017 | Silver keeps a country-year if it has production or consumption; Gold lists any year with a G7, China or India figure missing |
+| 216 countries and territories have production records, 79 have consumption figures | Demand comparisons use only China, India and the G7, which are complete from 2000 to 2024 |
 | OPEC data ends Mar 2025 | Not used as a forecasting feature |
